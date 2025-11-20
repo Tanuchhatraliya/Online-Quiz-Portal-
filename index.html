@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML MCQ Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="heading">
+        <h1>HTML MCQ Quiz</h1>
+        <p class="subtitle">
+          Test your HTML knowledge with these multiple-choice questions
+        </p>
+      </div>
+
+      <div class="quiz-info">
+        <div class="timer">Time: <span id="time">00:00</span></div>
+        <div class="score">
+          Score: <span id="score-display">0</span>/<span id="total-questions"
+            >25</span
+          >
+        </div>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+      </div>
+
+      <form id="quiz-form">
+        <!-- Questions will be dynamically inserted here -->
+      </form>
+
+      <div class="navigation">
+        <button id="prev-btn" disabled>Previous</button>
+        <button id="next-btn">Next</button>
+        <button id="submit-btn" style="display: none">Submit Quiz</button>
+      </div>
+
+      <div class="results-container" id="results">
+        <h2>Quiz Results</h2>
+        <div class="score-circle" id="final-score">0</div>
+        <div class="score-display">
+          You scored <span id="score-text">0</span> out of
+          <span id="total-score">25</span>
+        </div>
+        <p id="result-message"></p>
+
+        <div class="review-section" id="review-section">
+          <h3>Review Your Answers</h3>
+          <!-- Review content will be dynamically inserted here -->
+        </div>
+
+        <button id="restart-btn">Take Quiz Again</button>
+      </div>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
